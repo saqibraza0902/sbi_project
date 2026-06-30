@@ -1,0 +1,10 @@
+bayesflow
+torch
+biopython
+hmmlearn
+numpy
+matplotlib
+seaborn
+tensorflow
+jupyter 
+ipykernel
