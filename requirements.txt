@@ -3,6 +3,7 @@ torch
 biopython
 hmmlearn
 numpy
+pandas
 matplotlib
 seaborn
 tensorflow
